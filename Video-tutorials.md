@@ -1,5 +1,8 @@
 Starters:
 
+## Haskell
+
+[Brilliant series by Erik Meijer](http://channel9.msdn.com/Series/C9-Lectures-Erik-Meijer-Functional-Programming-Fundamentals/Lecture-Series-Erik-Meijer-Functional-Programming-Fundamentals-Chapter-1)
 ## Type safe printf
 
 [![Type safe printf](http://img.youtube.com/vi/fVBck2Zngjo/0.jpg)](http://www.youtube.com/watch?v=fVBck2Zngjo)
