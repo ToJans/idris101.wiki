@@ -11,3 +11,6 @@ Starters:
 ## Verifying a monoid
 
 [![Type safe printf](http://img.youtube.com/vi/P82dqVrS8ik/0.jpg)](http://www.youtube.com/watch?v=P82dqVrS8ik)
+
+## Great 2H+ intro to idris
+[![David Raymond Christiansen - Dependently Typed Programming in Idris - A Demo](http://img.youtube.com/vi/-CbFj9K9AQg/0.jpg)](http://www.youtube.com/watch?v=-CbFj9K9AQg)
