@@ -17,6 +17,7 @@ Issues will be named according to the convention `Problem [weeknr] - [team]` f.e
 ## Platform for the hangout
 
 For now: google hangout; alternatives are welcome.
+Please send an invitation to [this private google plus group](https://plus.google.com/communities/115384189989729854088).
 
 ## Composition of the teams
 
