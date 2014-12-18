@@ -2,13 +2,15 @@
 
 The idea is to have a weekly hangout with 3 to 4 persons, where we will
 - review all the teams' solutions from the previous week
-- solve one of the suggested problems using mob coding - google hangout (30ish minutes?) & document it
+- solve one of the suggested problems using mob coding (30ish minutes?) & document it
 - give a new problem to solve for next week
 
 ## Syllabus
 
 - team list: a google spreadsheet that describes per user and week the team he/she is in.
-- task list: a google spreadsheet that contains a problem to solve. Each team will add a new problem every week and teams will only solve problems suggested in the previous week.
+- problem: a github issue that contains a problem to solve for the next week. 
+A new issue will be created every week by each team.
+Issues will be named according to the convention `Problem [weeknr] - [team]` f.e. for week 1 an issue named `Problem 01 - red` will be created.
 
 ## Platform for the hangout
 
@@ -28,19 +30,23 @@ You can find out the team you're on for the week in **TODO** [the team list](#)
 
 As a lot of things can be learned from seeing another person's solution, you should start the hangout by looking at the problems the other groups solved in the previous week.
 
-You can find these solutions on github, under the folder `[weeknr]/[teamname]`, f.e. `week01/red`.
+You can find these solutions on github, under the folder `week[weeknr]/[teamname]`, f.e. `week01/red`.
 
-As a team reviewing another solution, you can add a file containing your remarks under under the folder `[weeknr]/[teamname]/[remarks].markdown`, f.e. if you are in team `green` and have a remark on the solution that team `red` answered in the first week, create a file `week01/red/remarks/green.markdown`.
+As a team reviewing another solution, you can add your remarks to the relevant issue.
 
 ### Solve a problem from the list
 
-Pick a problem that one of the teams suggested in the previous week. Try to solve it, and document your process as you progress (maybe using literate programming? ).
+Pick a problem that one of the teams suggested in the previous week. Try to solve it, and document your process as you progress (maybe using literate programming, or report it in the github issue? Don't know yet... ).
 
-Commit it under the folder `[weeknr]/[teamname]`, f.e. `week01/red`; don't forget to push your solution.
+Commit it under the folder `week[weeknr]/[teamname]`, f.e. `week01/red`; don't forget to push your solution.
 
-### Add a new problem for the next week to the list
+### Add a new problem for the next week to the issues
 
-Every week we will get a problem from every team that they want to solve. It should be solvable within 30ish minutes.
+Create a new github issue that contains a problem to solve for the next week. 
+
+It should be solvable within 30ish minutes.
+
+Issues will be named according to the convention `Problem [weeknr] - [team]` f.e. for week 1 an issue named `Problem 01 - red`.
 
 The goal of this group is to perform the bowling kata using idris, so that problem should end up on the problem list before November 2015...
 
