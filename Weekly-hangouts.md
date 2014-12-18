@@ -30,6 +30,8 @@ As a lot of things can be learned from seeing another person's solution, you sho
 
 You can find these solutions on github, under the folder `[weeknr]/[teamname]`, f.e. `week01/red`.
 
+As a team reviewing another solution, you can add a file containing your remarks under under the folder `[weeknr]/[teamname]/[remarks].markdown`, f.e. if you are in team `green` and have a remark on the solution that team `red` answered in the first week, create a file `week01/red/remarks/green.markdown`.
+
 ### Solve a problem from the list
 
 Pick a problem that one of the teams suggested in the previous week. Try to solve it, and document your process as you progress (maybe using literate programming? ).
