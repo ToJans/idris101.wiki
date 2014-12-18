@@ -50,5 +50,6 @@ Issues will be named according to the convention `Problem [weeknr] - [team]` f.e
 
 The goal of this group is to perform the bowling kata using idris, so that problem should end up on the problem list before November 2015...
 
-**TODO** [link to the task list]
+## In closing
 
+There will be a lot of different levels of experience in all of the teams. That is on purpose. If you know something that others don't, teach them. If everybody respects this rule all but one of us will make progress thanks to others. For the single person that will never benefit (i.e. the smartest): I'll buy you a beer at Build Stuff 2015 to compensate ;) .
