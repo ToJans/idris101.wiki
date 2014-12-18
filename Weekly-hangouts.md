@@ -10,9 +10,9 @@ The idea is to have a weekly hangout with 3 to 4 persons, where we will
 - team list: a google spreadsheet that describes per user and week the team he/she is in.
 - task list: a google spreadsheet that contains a problem to solve. Each team will add a new problem every week and teams will only solve problems suggested in the previous week.
 
-## Platform for the meeting
+## Platform for the hangout
 
-@Tojans - I would suggest google hangout; alternatives are welcome.
+For now: google hangout; alternatives are welcome.
 
 ## Composition of the teams
 
@@ -26,7 +26,7 @@ You can find out the team you're on for the week in **TODO** [the team list](#)
 
 ### Review all the solutions from the previous week
 
-As a lot of things can be learned from seeing another person's solution, you should start the meeting by looking at the problems the other groups solved in the previous week.
+As a lot of things can be learned from seeing another person's solution, you should start the hangout by looking at the problems the other groups solved in the previous week.
 
 You can find these solutions on github, under the folder `[weeknr]/[teamname]`, f.e. `week01/red`.
 
