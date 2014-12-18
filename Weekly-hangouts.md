@@ -43,7 +43,7 @@ Pick a problem that one of the teams suggested in the previous week. Try to solv
 
 Commit it under the folder `week[weeknr]/[teamname]`, f.e. `week01/red`; don't forget to push your solution.
 
-If it's an individual achievement, post under your github user name in lowercase (in my case this would be `week01/tojans`).
+If it's an individual achievement, post under your github user name in lowercase (in my case this would be the folder `week01/tojans`).
 
 Please respect upper/lowercase as linux users might have issues with the distinction between lower-/uppercase.
 
