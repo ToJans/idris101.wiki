@@ -2,8 +2,10 @@
 
 The idea is to have a weekly hangout with 3 to 4 persons, where we will
 - review all the teams' solutions from the previous week
-- solve one of the suggested problems using mob coding (30ish minutes?) & document it
+- solve one of the suggested problems using mob and /or individual (TBD during the hangout) coding (30ish minutes?) & document it
 - give a new problem to solve for next week
+
+
 
 ## Syllabus
 
